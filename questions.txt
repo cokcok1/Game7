@@ -1,0 +1,109 @@
+@h|習慣或經常做的事用 present simple（always, usually, every…）。
+@f|事實或固定時間表用 present simple。
+@n|此刻或暫時進行中的事用 present continuous（now, Look!, this week）。
+@s|狀態動詞（know, like, need, believe, belong…）通常不用進行式。
+@p|已說明過去時間（yesterday, ago, last, in 2019, when）用 past simple。
+@u|由過去持續到現在（since, for）用 present perfect。
+@r|未指明時間、經驗或對現在有影響（ever, never, yet, already, just）用 present perfect。
+#1 Present simple vs continuous
+She ___ to work by bus every day.|goes|is going|go|h
+Look! It ___.|is snowing|snows|snow|n
+Water ___ at 100°C at sea level.|boils|is boiling|boil|f
+I ___ the answer now.|know|am knowing|knows|s
+Be quiet. The baby ___.|is sleeping|sleeps|sleep|n
+He usually ___ coffee in the morning.|drinks|is drinking|drink|h
+We ___ with friends this week.|are staying|stay|stays|n
+The train ___ at 6:15 every weekday.|leaves|is leaving|leave|f
+I ___ some help with this form.|need|am needing|needs|s
+They ___ dinner at the moment.|are having|have|has|n
+My father never ___ meat.|eats|is eating|eat|h
+The sun ___ in the east.|rises|is rising|rise|f
+Listen! Someone ___ at the door.|is knocking|knocks|knock|n
+This bag ___ to me.|belongs|is belonging|belong|s
+How often ___ to the gym?|do you go|are you going|you go|h
+Why ___ a coat today? It's warm.|are you wearing|do you wear|you wear|n
+The shop ___ at 9 a.m. every day.|opens|is opening|open|f
+I ___ what you mean.|understand|am understanding|understands|s
+She ___ on a new project these days.|is working|works|work|n
+He ___ his teeth twice a day.|brushes|is brushing|brush|h
+Right now I ___ an email.|am writing|write|writes|n
+Calgary ___ in Alberta.|is|is being|are|s
+My sister ___ TV in the evenings.|watches|is watching|watch|h
+Please wait. I ___ on the phone.|am talking|talk|talks|n
+Do you ___ this song?|like|liking|likes|s
+The earth ___ around the sun.|goes|is going|go|f
+Prices ___ quickly this year.|are rising|rise|rises|n
+On Sundays we ___ to church.|go|are going|goes|h
+Shh! They ___ an exam.|are taking|take|takes|n
+This soup ___ salty.|tastes|is tasting|taste|s
+He ___ with his parents until he finds a flat.|is living|lives|live|n
+A week ___ seven days.|has|is having|have|f
+I rarely ___ late.|sleep|am sleeping|sleeps|h
+What ___ right now?|are you doing|do you do|you do|n
+She ___ three languages.|speaks|is speaking|speak|f
+We ___ you are right.|believe|are believing|believes|s
+The kids ___ in the garden at the moment.|are playing|play|plays|n
+___ your boss work on Saturdays?|Does|Is|Do|h
+I can't come. I ___ dinner.|am cooking|cook|cooks|n
+The course ___ on 5 January, according to the schedule.|starts|start|is start|f
+He ___ a new car. He can't stop talking about it.|wants|is wanting|want|s
+Every summer they ___ camping.|go|are going|goes|h
+Watch out! That car ___ towards us.|is coming|comes|come|n
+Light ___ faster than sound.|travels|is travelling|travel|f
+I ___ the bus this month because my car is broken.|am taking|take|takes|n
+It ___ a lot in Hong Kong in summer.|rains|is raining|rain|h
+The box ___ old letters.|contains|is containing|contain|s
+Your English ___ better and better.|is getting|gets|get|n
+She always ___ her homework before dinner.|finishes|is finishing|finish|h
+___ this word mean "happy"?|Does|Is|Do|s
+#2 Past simple vs present perfect
+I ___ him yesterday.|saw|have seen|seen|p
+She ___ here since 2020.|has lived|lived|lives|u
+___ you ever been to Japan?|Have|Did|Are|r
+We ___ that film last night.|watched|have watched|watch|p
+I haven't finished ___.|yet|ago|yesterday|r
+He ___ his keys, so he can't get in now.|has lost|loses|is losing|r
+They ___ married in 2015.|got|have got|get|p
+I ___ her for ten years, and we're still close.|have known|knew|know|u
+Shakespeare ___ many plays.|wrote|has written|writes|p
+I have never ___ sushi.|eaten|ate|eat|r
+When ___ you arrive?|did|have|were|p
+She has just ___ home.|gone|went|go|r
+He ___ his job two weeks ago.|quit|has quit|quits|p
+We ___ three meetings so far this week.|have had|had|are having|r
+I ___ born in Hong Kong.|was|have been|am|p
+It ___ since this morning.|has rained|rained|rains|u
+I ___ my homework already.|have done|did do|am doing|r
+Columbus ___ to America in 1492.|sailed|has sailed|sails|p
+___ you finished yet?|Have|Did|Are|r
+I ___ to Paris in 2018.|went|have gone|have been|p
+How long ___ you had this phone?|have|did|are|u
+She ___ me an email an hour ago.|sent|has sent|sends|p
+This is the best book I ___.|have ever read|ever read|am reading|r
+I ___ breakfast this morning. It's now 9 p.m.|skipped|have skipped|skip|p
+He has worked there ___ May.|since|for|from|u
+They have been friends ___ six months.|for|since|during|u
+When I was a child, I ___ milk.|hated|have hated|hate|p
+Prices ___ a lot since last year.|have risen|rose|rise|u
+I can't pay. I ___ my wallet at home.|have left|leave|am leaving|r
+My grandfather ___ in a factory before he died.|worked|has worked|works|p
+We ___ each other since university.|haven't seen|didn't see|don't see|u
+___ you see the news last night?|Did|Have|Were|p
+I've ___ seen such a big dog.|never|yesterday|ago|r
+He ___ three cups of coffee today, and it's only noon.|has drunk|drinks|is drinking|r
+The Second World War ___ in 1945.|ended|has ended|ends|p
+Look! Someone ___ the window.|has broken|breaks|is breaking|r
+I ___ to him last Monday.|spoke|have spoken|speak|p
+She ___ in this company for five years now.|has worked|works|is working|u
+I lived there for a year, then I ___ in 2010.|moved|have moved|move|p
+Have you booked the flight? Yes, I've ___ done it.|already|yet|ago|r
+What time ___ the meeting start yesterday?|did|has|was|p
+I ___ so happy since I changed jobs.|have been|was|am|u
+The train has ___ left. You just missed it.|just|ago|yet|r
+We ___ in this house when I was born.|lived|have lived|live|p
+He ___ a word since he came in.|hasn't said|didn't say|doesn't say|u
+I ___ this film before, so let's choose another.|have seen|am seeing|see|r
+Dinosaurs ___ millions of years ago.|lived|have lived|live|p
+So far, I ___ 50 pages.|have read|read yesterday|am read|r
+She ___ sick last week, but she's fine now.|was|has been|is|p
+Since 2021, the city ___ two new bridges.|has built|built|builds|u

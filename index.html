@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tense 練習簿</title><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#eef3fb;--card:#fff;--ink:#14286b;--line:#b9c9e8;--ok:#137a4b;--no:#c22f4e}
+@media(prefers-color-scheme:dark){:root{--bg:#101729;--card:#19223a;--ink:#e3eaff;--line:#35456e;--ok:#5fd39b;--no:#ff8da3}}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:34rem;margin:auto;padding:1rem}
+button{display:block;width:100%;margin:.6rem 0;padding:.8rem 1rem;font:inherit;text-align:left;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:.5rem}
+.q{font:1.4rem/2 Georgia,serif;border-bottom:2px solid var(--line)}
+.ok{border:3px solid var(--ok)}.no{border:3px solid var(--no)}
+</style></head><body><main id="m">載入中…</main><script>
+const R={},T=[],m=document.getElementById('m');
+let wrong=new Set();try{wrong=new Set(JSON.parse(localStorage.wrong||'[]'))}catch(e){}
+const save=()=>{try{localStorage.wrong=JSON.stringify([...wrong])}catch(e){}};
+const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(t,x,c)=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;m.append(e);return e};
+const btn=(x,f)=>{const b=el('button',x);b.onclick=f;return b};
+const all=()=>T.flatMap(t=>t.q);
+function home(){m.textContent='';el('h1','Tense 練習簿');
+ T.forEach(t=>btn(`${t.name}（${t.q.length} 題）`,()=>run(t.q)));
+ btn('混合挑戰（20 題）',()=>run(mix(all()).slice(0,20)));
+ const w=all().filter(q=>wrong.has(q[0]));
+ if(w.length)btn(`重做錯題（${w.length} 題）`,()=>run(w))}
+function run(list){const qs=mix([...list]);let i=0,score=0;
+ (function show(){m.textContent='';
+  if(i==qs.length){el('h2',`完成！答啱 ${score} / ${qs.length}`);btn('返回主頁',home);return}
+  const [s,a,b,c,k]=qs[i];
+  btn('返回主頁',home);el('p',`第 ${i+1} / ${qs.length} 題`);el('p',s,'q');
+  const bs=mix([a,b,c]).map(o=>btn(o,function(){
+   bs.forEach(x=>{x.disabled=true;if(x.textContent==a)x.className='ok'});
+   if(o==a){score++;wrong.delete(s)}else{this.className='no';wrong.add(s)}
+   save();el('p',(o==a?'✓ 啱！':'✗ 正確答案：'+a+'。')+R[k]);
+   if(s.includes('___')&&window.speechSynthesis)btn('🔊 聽全句',()=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.replace('___',a));u.lang='en-US';speechSynthesis.speak(u)});
+   btn('下一題',()=>{i++;show();scrollTo(0,0)}).scrollIntoView({block:'nearest'})}))})()}
+fetch('questions.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(x=>{
+ x.split('\n').map(l=>l.trim()).filter(Boolean).forEach(l=>{
+  if(l[0]=='@'){const[k,v]=l.slice(1).split('|');R[k]=v}
+  else if(l[0]=='#')T.push({name:l.replace(/^#\d+ /,''),q:[]});
+  else T.at(-1).q.push(l.split('|'))});home()})
+ .catch(()=>m.textContent='讀唔到 questions.txt，請經 GitHub Pages 開啟。');
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
